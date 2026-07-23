@@ -1,0 +1,8 @@
+{
+  "name": "playwright-template",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "latest"
+  }
+}

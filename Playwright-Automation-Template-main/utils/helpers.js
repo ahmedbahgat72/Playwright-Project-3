@@ -1,0 +1,1 @@
+export function randomEmail(){ return `user_${Date.now()}@mail.com`; }
